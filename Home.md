@@ -1,6 +1,4 @@
-# Shairport-Sync
-
-## Introduction
+# Shairport Sync
 This project started when I saw [reviews [Accessed May 14, 2014]](http://www.amazon.com/Topping-TP30-Digital-Amplifier-USB-DAC/dp/B005D7SKWK) for the Topping TP30, a low-cost HiFi amplifier with USB input. The reviews are generally excellent and it's pretty cheap, so I thought it would be nice to get a fully digital multi-room hifi system based around the TP30 and iTunes. I already have a couple of amplifiers connected to Airport Expresses around the house, and wanted to try my luck with this approach.
 
 To summarize, what I wanted was:
