@@ -65,5 +65,5 @@ You can toggle the filter on and off while music is playing in order to hear the
 * Turn it back on: `dbus-send --print-reply --system --dest=org.gnome.ShairportSync /org/gnome/ShairportSync org.freedesktop.DBus.Properties.Set string:org.gnome.ShairportSync string:Convolution variant:boolean:true`
 * Change the filter file: `/dbus-send --print-reply --system --dest=org.gnome.ShairportSync /org/gnome/ShairportSync org.freedesktop.DBus.Properties.Set string:org.gnome.ShairportSync string:ConvolutionImpulseResponseFile variant:string:"/path/to/impulse_2.wav"`
 
-## Contributor
-This page on DSP was kindly contributed by [Paul Wieland](https://github.com/PaulWieland).
+## Contributors
+Thanks to [Yann Pomarède](https://github.com/yannpom) for the code and to [Paul Wieland](https://github.com/PaulWieland) for this guide.
