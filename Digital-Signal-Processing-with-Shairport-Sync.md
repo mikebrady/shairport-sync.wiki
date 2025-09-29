@@ -37,7 +37,7 @@ _Note_ that you can use any computer to take the measurement and produce the fil
     * Move this WAV file to the computer that will be running Shairport-Sync.
 1. Edit your `/etc/shairpoint-sync.conf` file and add the following section:
     ```
-    dsp
+    dsp =
     {
         convolution = "yes";
         convolution_ir_file = "/path/to/impulse.wav";
