@@ -30,8 +30,11 @@ _Note_ that you can use any computer to take the measurement and produce the fil
    * Select your speaker _Output Device_ and microphone _Input Device_
    * From the _Levels_ drop down, choose _Use main speaker test signal to check/set levels_
    * Click _Check Levels_ then click _Next_
-   * You should hear static coming out of the speakers and REW's SPL meter should show levels on the output and input. If you do not hear static, correct the _Output Device_ settings. If you do not see levels on the Input meter, check the _Input Device_ settings. If the levels are too high (clipping) turn your volume down. ![](https://user-images.githubusercontent.com/4663918/112840452-595c7a80-906d-11eb-86a2-de4fa08a4be4.png)
+   * You should hear static coming out of the speakers and REW's SPL meter should show levels on the output and input. If you do not hear static, correct the _Output Device_ settings. If you do not see levels on the Input meter, check the _Input Device_ settings. If the levels are too high (clipping) turn your volume down. 
+   <img width="535" alt="Preferences" src="https://github.com/user-attachments/assets/35a43029-ba0b-4f69-96e3-5e942c459ab8" />
+
    * Click Finish to return to the main REW window
+
 1. Click the **_Measure_** icon
    * Click _Start Measuring_
    * REW will output a sine sweep and record the result
@@ -57,7 +60,7 @@ _Note_ that you can use any computer to take the measurement and produce the fil
     };
     ```
 
-1. Restart `Shairport-Sync`
+1. Restart Shairport Sync
 
 Shairport Sync will now use the appropriate convolution filter to adjust the sound characteristics -- one for 44,100 output, the other for 48,000 output.
 
