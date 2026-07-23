@@ -10,7 +10,7 @@ FIR filter files, or simply "IR files", must match the formats of the _output_ g
 
 You can provide Shairport Sync will a list of IR files, and it will select the first one that matches the output rate and channel count. Failing that, the first monophonic IR file that matches the output rate will be selected. If no IR file matches the output rate, convolution will not be performed.
 
-This guide refers to Shairpory Sync 5 or later, built with convolution support.
+This guide refers to Shairport Sync 5 or later, built with convolution and D-Bus interface support.
 
 ## Using Room EQ Wizard
 These instructions explain how to use an application called Room EQ Wizard (REW) to generate an impulse response filter file for use with Shairport-Sync. REW can be used to play a sine-sweep through your speakers, while simultaneously recording that sine sweep from a microphone. REW compares the recorded sine-sweep against the baseline and then produces a correction filter to get a flat frequency response.
